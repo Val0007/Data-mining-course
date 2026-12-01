@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(/c/Python313/python -c \"import nbclient, nbformat, ipykernel; print\\('ok313'\\)\")",
+      "Bash(/c/Python311/python -c \"import nbclient, nbformat, ipykernel; print\\('ok311'\\)\")",
+      "Bash(py -0p)",
+      "Bash(curl -sI http://fimi.uantwerpen.be/data/T10I4D100K.dat)",
+      "Bash(python \"C:/Users/inesv/AppData/Local/Temp/claude/40815830a281b8af/d27d83a2-1e92-4eb4-9f26-a9990368834c/scratchpad/bench_triest.py\" triangles.ipynb web-Google.txt 10000,100000)"
+    ]
+  }
+}
